@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melkschuimer Shop</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f2f2f2;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      padding: 40px;
+    }
+
+    .product {
+      background: white;
+      width: 320px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .product img {
+      width: 100%;
+    }
+
+    .content {
+      padding: 20px;
+    }
+
+    .price {
+      font-size: 28px;
+      color: #27ae60;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    .desc {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 15px;
+    }
+
+    button {
+      background: #27ae60;
+      color: white;
+      border: none;
+      padding: 12px;
+      width: 100%;
+      font-size: 16px;
+      cursor: pointer;
+      border-radius: 8px;
+    }
+
+    button:hover {
+      background: #219150;
+    }
+
+    .reviews {
+      margin-top: 15px;
+      font-size: 13px;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  🥛 Melkschuimer Shop - Vandaag Deal
+</header>
+
+<div class="container">
+  <div class="product">
+
+    <img src="https://images.unsplash.com/photo-1585238342028-4f6d0c2a0caa" alt="melkschuimer">
+
+    <div class="content">
+      <h2>Mini Melkschuimer</h2>
+
+      <div class="price">€10</div>
+
+      <div class="desc">
+        Perfect voor cappuccino, latte en warme melk thuis.
+        Klein, snel en krachtig.
+      </div>
+
+      <button onclick="buy()">Koop nu</button>
+
+      <div class="reviews">
+        ⭐⭐⭐⭐⭐ 4.8/5 (124 reviews)
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  function buy() {
+    alert("Bedankt voor je bestelling! (demo site)");
+  }
+</script>
+
+</body>
+</html>
